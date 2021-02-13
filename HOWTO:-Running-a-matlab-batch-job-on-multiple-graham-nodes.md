@@ -38,7 +38,7 @@ Note: The double quotes around the -batch argument are required, which is why th
 
 This command will create a SLURM script to run your job, and do a dry run (but not actually submit the job):
 ```
-joblistSubmit -t myjoblist.txt
+joblistSubmit myjoblist.txt -t
 ```
 
 The job will be created under a `jobs/` folder in your current directory. To actually submit the job, you can run the above command without the `-t` flag, or simply run `sbatch <jobfile>.job`. 
